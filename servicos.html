@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços - Kavôd Assessoria e Consultoria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap fade-in">
+    <a href="index.html" class="brand">
+      <img src="logo-consultoria.png" alt="Logotipo Kavôd" class="logo slide-left" />
+    </a>
+    <nav class="main-nav slide-right">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html" class="active">Serviços</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="servicos fade-in">
+  <div class="container">
+
+    <h2 class="section-title slide-left">Nossos serviços</h2>
+    <p class="fade-in" style="max-width: 720px; margin-bottom: 40px;">
+      Atuamos de forma estratégica, clara e personalizada para apoiar o crescimento, a organização e a segurança 
+      fiscal de micro e pequenas empresas. Clique nos serviços abaixo para visualizar os detalhes.
+    </p>
+
+    <div class="servicos-container">
+
+      <!-- CONTABILIDADE CONSULTIVA -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('consultiva')">
+        <h3>Contabilidade consultiva</h3>
+        <p>Planejamento tributário contínuo e suporte estratégico às decisões.</p>
+        <div id="consultiva" class="detalhe-servico">
+          <p>
+            A contabilidade consultiva da Kavôd vai muito além das rotinas tradicionais.  
+            Oferecemos planejamento tributário recorrente, análise de indicadores,
+            simulações fiscais, revisão de regime tributário e relatórios estratégicos
+            que ajudam o empreendedor a tomar decisões com segurança e previsibilidade.
+          </p>
+        </div>
+      </div>
+
+      <!-- DEPARTAMENTO PESSOAL -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('pessoal')">
+        <h3>Departamento pessoal</h3>
+        <p>Folha de pagamento, admissão, rescisão e conformidade trabalhista.</p>
+        <div id="pessoal" class="detalhe-servico">
+          <p>
+            Cuidamos de toda a rotina trabalhista: admissões, rescisões, folha de pagamento,
+            encargos, gestão de benefícios e integração completa com o eSocial.  
+            Nosso compromisso é oferecer segurança jurídica, prevenção de passivos e comunicação clara.
+          </p>
+        </div>
+      </div>
+
+      <!-- LEGALIZAÇÃO -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('legalizacao')">
+        <h3>Legalização de empresas</h3>
+        <p>Abertura, alteração, regularizações e encerramento.</p>
+        <div id="legalizacao" class="detalhe-servico">
+          <p>
+            Realizamos abertura de empresas, alterações contratuais, regularizações e encerramentos.
+            Fazemos análise completa de enquadramento tributário e societário,
+            cuidamos de registros em todos os órgãos públicos e garantimos total segurança jurídica
+            em cada etapa da vida da empresa.
+          </p>
+        </div>
+      </div>
+
+      <!-- BPO FINANCEIRO -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('bpo')">
+        <h3>BPO financeiro</h3>
+        <p>Gestão financeira organizada e previsível.</p>
+        <div id="bpo" class="detalhe-servico">
+          <p>
+            Assumimos a gestão financeira da sua empresa com profissionalismo:
+            fluxo de caixa, conciliações, contas a pagar e a receber, indicadores mensais
+            e relatórios que facilitam decisões rápidas e precisas.
+            O BPO da Kavôd transforma sua rotina administrativa em uma ferramenta estratégica.
+          </p>
+        </div>
+      </div>
+
+      <!-- RELATÓRIOS GERENCIAIS -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('relatorios')">
+        <h3>Relatórios gerenciais</h3>
+        <p>Informações claras para decisões inteligentes.</p>
+        <div id="relatorios" class="detalhe-servico">
+          <p>
+            Desenvolvemos relatórios gerenciais completos: análises comparativas,
+            indicadores de desempenho, gráficos e leitura executiva simplificada.
+            Nossa missão é traduzir números em clareza, direcionamento e estratégia.
+          </p>
+        </div>
+      </div>
+
+      <!-- CONSULTAS E REGULARIZAÇÕES -->
+      <div class="servico-card fade-in" onclick="toggleDetalhe('consultas')">
+        <h3>Consultas e regularizações</h3>
+        <p>Pendências fiscais, certidões e medidas preventivas.</p>
+        <div id="consultas" class="detalhe-servico">
+          <p>
+            Realizamos consultas fiscais, trabalhistas e tributárias, emissão de certidões,
+            parcelamentos, regularizações e medidas preventivas.
+            Mantemos sua empresa sempre organizada, evitando impedimentos, multas e transtornos futuros.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer fade-in">
+  <div class="container">
+    <p>&copy; 2025 Kavôd Assessoria e Consultoria - Todos os direitos reservados.</p>
+    <p class="institucional">CNPJ: 50.214.373/0001-33</p>
+    <p><a href="https://instagram.com/kavod_assessoria" target="_blank" rel="noopener">Instagram: @kavod_assessoria</a></p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

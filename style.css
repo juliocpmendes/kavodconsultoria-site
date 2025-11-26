@@ -1,0 +1,343 @@
+/* ======================================================
+   STYLE.CSS — KAVÔD (VERSÃO FINAL, PREMIUM, RESPONSIVA)
+   Paleta: Preto / Grafite / Dourado (manual da marca)
+   ====================================================== */
+
+/* -------------------------
+   RESET & BASE
+   ------------------------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  background: #1A191A;
+  color: #DADADA;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Fonte institucional Aftika */
+@font-face {
+  font-family: "Aftika";
+  src: url("fonts/Aftika-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+.institucional {
+  font-family: "Aftika", "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+/* Container */
+.container { width: 92%; max-width: 1200px; margin: 0 auto; }
+
+/* Links gerais */
+a { color: inherit; text-decoration: none; }
+a:focus, button:focus {
+  outline: 3px solid rgba(181,146,62,0.18);
+  outline-offset: 3px;
+}
+
+/* -------------------------
+   CORES DA MARCA
+   ------------------------- */
+:root{
+  --bg: #1A191A;
+  --block: #262626;
+  --card: #1F1F1F;
+  --accent: #B5923E;
+  --accent-2: #D1B46F;
+  --muted: #373435;
+  --text: #DADADA;
+  --text-2: #BFBFBF;
+  --white: #ffffff;
+}
+
+/* -------------------------
+   HEADER / NAV
+   ------------------------- */
+.site-header {
+  background: var(--block);
+  border-bottom: 1px solid var(--muted);
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  transition: background .25s ease, padding .25s ease, box-shadow .25s ease;
+}
+.header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.logo { max-height: 72px; height: auto; display: inline-block; }
+
+/* NAV */
+.main-nav ul {
+  list-style: none;
+  display:flex;
+  gap: 24px;
+  align-items:center;
+}
+.main-nav ul li a {
+  color: var(--text);
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: color .18s ease, border-color .18s ease;
+}
+.main-nav ul li a:hover,
+.main-nav ul li a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Mobile toggle */
+.nav-toggle { display:none; }
+
+/* Header scrolled */
+.site-header.scrolled {
+  background: rgba(255,255,255,0.04);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+  padding: 8px 0;
+}
+
+/* -------------------------
+   HERO
+   ------------------------- */
+.hero {
+  background: linear-gradient(180deg, rgba(0,0,0,0.06), transparent);
+  padding: 72px 0;
+  border-radius: 12px;
+  margin: 24px auto;
+}
+.hero .container { text-align: left; }
+
+.hero h1 {
+  font-size: 2.6rem;
+  color: var(--accent);
+  margin-bottom: 12px;
+  line-height: 1.05;
+}
+.hero p {
+  color: var(--text);
+  font-size:1.05rem;
+  margin-bottom:18px;
+  max-width:880px;
+}
+
+/* -------------------------
+   BUTTONS / CTA
+   ------------------------- */
+.btn, .btn-cta {
+  display:inline-block;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 12px 22px;
+  border-radius:8px;
+  font-weight:700;
+  transition: transform .22s ease, box-shadow .22s ease, background .18s ease;
+  text-decoration:none;
+}
+.btn-cta { color: var(--white); }
+
+.btn:hover, .btn-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  background: var(--accent-2);
+}
+
+/* -------------------------
+   SECTIONS
+   ------------------------- */
+section { padding: 48px 0; scroll-margin-top: 92px; border-radius: 12px; }
+section.block { background: var(--block); }
+
+.sobre-section,
+.servicos-section,
+.contato-section {
+  background: var(--block);
+  margin: 32px auto;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+}
+
+/* TITLES */
+.section-title {
+  color: var(--accent);
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.subsection-title {
+  color: var(--text);
+  font-size:1.15rem;
+  margin-top:18px;
+  margin-bottom:8px;
+}
+
+/* TEXT */
+p { color: var(--text); font-size:1rem; }
+.subtitulo { color: var(--text-2); font-size:1.05rem; margin-bottom:20px; }
+
+/* -------------------------
+   SERVIÇOS (cards)
+   ------------------------- */
+.servicos-container {
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap:22px;
+  margin-top:18px;
+}
+.servico-card {
+  background: var(--card);
+  border: 1px solid var(--muted);
+  padding:20px;
+  border-radius:10px;
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+  cursor:pointer;
+}
+.servico-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45);
+  border-color: var(--accent);
+}
+
+/* detalhe-servico */
+.detalhe-servico {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding: 0;
+  border-top: 1px solid rgba(255,255,255,0.03);
+  margin-top: 12px;
+  transition: max-height .36s ease, opacity .36s ease, padding .28s ease;
+}
+.detalhe-servico.open {
+  max-height: 600px;
+  opacity: 1;
+  padding: 12px 0 0 0;
+}
+
+/* -------------------------
+   CTA BANNER
+   ------------------------- */
+.cta-banner {
+  background: linear-gradient(180deg, rgba(55,52,53,0.12), rgba(55,52,53,0.04));
+  padding: 44px 20px;
+  border-radius: 12px;
+  margin: 28px auto;
+  border: 1px solid rgba(255,255,255,0.02);
+}
+.cta-banner h2 { color: var(--accent); margin-bottom:8px; }
+.cta-banner p { color: var(--text); margin-bottom:18px; }
+
+/* -------------------------
+   CONTATO / CARD
+   ------------------------- */
+.contato-card {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid var(--muted);
+  max-width: 680px;
+  margin: 20px auto;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+
+/* -------------------------
+   FOTO antiga
+   ------------------------- */
+.foto-discreta {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  opacity: 0.95;
+}
+
+/* responsivo foto antiga */
+@media (max-width: 600px) {
+  .foto-discreta { max-width: 140px; }
+}
+
+/* ======================================================
+   NOVO LAYOUT — FOTO AO LADO (Sobre)
+   ====================================================== */
+.sobre-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-top: 32px;
+}
+.sobre-foto { flex-shrink: 0; }
+
+.foto-lateral {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  opacity: 0.95;
+}
+.sobre-conteudo { flex: 1; }
+
+.valores-lista {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+.valores-lista li {
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+/* responsivo foto lateral */
+@media (max-width: 768px) {
+  .sobre-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+  .foto-lateral { max-width: 180px; }
+}
+
+/* ======================================================
+   CONTATO — LINKS INTERATIVOS
+   ====================================================== */
+
+.contato-item {
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+}
+
+.contato-item strong {
+  color: var(--accent);
+}
+
+.icon-inline {
+  margin-left: 6px;
+  margin-right: 6px;
+  opacity: 0.85;
+  font-size: 1.1rem;
+}
+
+.contato-link {
+  color: var(--accent-2);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color .2s ease, opacity .2s ease, text-shadow .2s ease;
+}
+
+.contato-link:hover {
+  color: #FFD98B;
+  opacity: 1;
+  text-shadow: 0 0 12px rgba(181,146,62,0.45);
+}
